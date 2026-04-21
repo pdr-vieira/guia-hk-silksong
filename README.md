@@ -44,3 +44,9 @@ Ele foi imortalizado no jogo a pedido de um fã da vida real, Seth Goldman, que 
 **_Que essas revelações dos bastidores iluminem a sua contínua peregrinação por Pharloom! Se precisar que eu desenterre mais segredos sobre o desenvolvimento ou a lore, estarei aqui._**
 
 ---
+
+## Prompts, insights e conclusões
+
+> O texto acima, *MINIGUIA - Desenvolvimento de Hollow Knight: Silksong*, foi criado pelo Notebook LM sobre o jogo. Eu pedi que ele se comportasse como a) um ser onisciente do universo do jogo, que conhece Fiarlongo e todos os insetos que lá habitam, sem restrições; e b) como o quarto membro da Team Cherry (desenvolvedora da franquia) e soubesse tudo sobre as notícias, histórias e informações sobre o jogo no mundo real.
+
+> 
